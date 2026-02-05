@@ -1,0 +1,82 @@
+/* Mengatur tampilan dasar halaman */
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+
+  /* Membuat konten berada di tengah layar */
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+/* Container utama aplikasi */
+.container {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 350px;
+
+  /* Efek bayangan */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Judul */
+h1 {
+  text-align: center;
+}
+
+/* Form input */
+form {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+
+/* Style untuk input, tombol, dan select */
+input, button, select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Tombol tambah */
+button {
+  background: #537bcc;
+  color: white;
+  cursor: pointer;
+  border: none;
+}
+
+/* Efek hover pada tombol */
+button:hover {
+  background: #537bcc;
+}
+
+/* Menghilangkan bullet pada list */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* Setiap item tugas */
+li {
+  background: #fafafa;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 5px;
+
+  /* Posisi isi dan tombol */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Tombol hapus */
+.delete-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px 8px;
+  cursor: pointer;
+  border-radius: 4px;
+}

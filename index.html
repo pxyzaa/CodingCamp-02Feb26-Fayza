@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>To-Do List</title>
+
+  <!-- Menghubungkan file CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Container utama aplikasi -->
+  <div class="container">
+    <h1>To-Do List</h1>
+
+    <!-- Form untuk menambahkan tugas -->
+    <form id="todo-form">
+      <!-- Input teks untuk nama tugas -->
+      <input 
+        type="text" 
+        id="task-input" 
+        placeholder="Enter task..." 
+      />
+
+      <!-- Input tanggal tugas -->
+      <input 
+        type="date" 
+        id="date-input" 
+      />
+
+      <!-- Tombol untuk menambahkan tugas -->
+      <button type="submit">Add</button>
+    </form>
+
+    <!-- Bagian filter tugas -->
+    <div class="filter">
+      <label>Filter:</label>
+
+      <!-- Dropdown untuk memilih jenis filter -->
+      <select id="filter">
+        <option value="all">All</option>
+        <option value="today">Today</option>
+        <option value="upcoming">Upcoming</option>
+      </select>
+    </div>
+
+    <!-- Tempat menampilkan daftar tugas -->
+    <ul id="todo-list"></ul>
+  </div>
+
+  <!-- Menghubungkan file JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>
